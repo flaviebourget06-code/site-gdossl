@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "CC",
+    "description": "",
+    "home_page_url": "https://flaviebourget06-code.github.io/site-gdossl",
+    "feed_url": "https://flaviebourget06-code.github.io/site-gdossl/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Flavie"
+    },
+    "items": [
+    ]
+}

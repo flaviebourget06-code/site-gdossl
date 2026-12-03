@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://flaviebourget06-code.github.io/site-gdossl/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://flaviebourget06-code.github.io/site-gdossl/</loc>
+</url>
+<url>
+<loc>https://flaviebourget06-code.github.io/site-gdossl/comment-ca-marche/</loc>
+<lastmod>2026-12-01T19:06:18+01:00</lastmod>
+</url>
+<url>
+<loc>https://flaviebourget06-code.github.io/site-gdossl/conciergerie/</loc>
+<lastmod>2026-12-01T19:06:54+01:00</lastmod>
+</url>
+<url>
+<loc>https://flaviebourget06-code.github.io/site-gdossl/contacts/</loc>
+<lastmod>2026-11-11T16:21:07+01:00</lastmod>
+</url>
+<url>
+<loc>https://flaviebourget06-code.github.io/site-gdossl/packs-et-tarifs/</loc>
+<lastmod>2026-12-01T19:05:21+01:00</lastmod>
+</url>
+<url>
+<loc>https://flaviebourget06-code.github.io/site-gdossl/page-daccueil/</loc>
+<lastmod>2026-12-03T16:59:49+01:00</lastmod>
+<image:image>
+<image:loc>images/accueil-hero-chalet-skis.jpg</image:loc>
+<image:title><![CDATA[Skis et chaussures prêts à être livrés devant un chalet de Courchevel 1850]]></image:title>
+</image:image>
+</url>
+</urlset>
